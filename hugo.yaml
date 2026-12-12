@@ -229,6 +229,9 @@ params:
     enable: true
     title: "Writing"
     items:
+      - title: "Unpatched critical vulnerabilities in orjson"
+        content: "Trail of Bits Blog, 2026"
+        url: "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
       - title: "Shipping post-quantum cryptography to Python"
         content: "Trail of Bits Blog, 2026"
         url: "https://blog.trailofbits.com/2026/06/30/shipping-post-quantum-cryptography-to-python/"
@@ -271,6 +274,12 @@ params:
     enable: true
     title: "Disclosures"
     items:
+      - title: "CVE-2026-120505 / CVE-2026-120506"
+        content: "Code execution and JSON parsing vulnerabilities in orjson (2026)"
+        url: "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/#appendix-disclosure-timeline"
+      - title: "CVE-2026-105764"
+        content: "Remote code execution via SVG uploads in Immich (2026)"
+        url: "https://github.com/immich-app/immich/security/advisories/GHSA-q89f-h332-8q2h"
       - title: "GHSA-3rpf-frgx-xq34 / GHSA-c2pj-cg4r-88c8"
         content: "Vulnerabilities in libevent (2026)"
         url: "https://github.com/libevent/libevent/security/advisories/GHSA-3rpf-frgx-xq34"
@@ -279,6 +288,7 @@ params:
         url: "https://github.com/surrealdb/surrealdb/security/advisories/GHSA-q729-696q-g9pq"
       - title: "CVE-2026-23896"
         content: "Privilege Escalation in Immich (2026)"
+        url: "https://github.com/immich-app/immich/security/advisories/GHSA-237r-x578-h5mv"
       - title: "CVE-2025-33238 / CVE-2025-33254"
         content: "Denial of Service in NVIDIA Triton Inference Server (2025)"
         url: "https://nvidia.custhelp.com/app/answers/detail/a_id/5790"
