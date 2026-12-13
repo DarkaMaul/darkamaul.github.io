@@ -9,9 +9,7 @@
       <a href="#projects">Selected work <span aria-hidden="true">↓</span></a>
       <a href="{{ .cv }}" download>Download CV</a>
     </div>
-    <nav aria-label="Profiles" class="resource-links">
-      {{ range .profiles }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}
-    </nav>
+    {{ partial "profiles.html" .profiles }}
   </div>
   <img src="{{ .image }}" alt="Alexis Challande" width="911" height="842">
 </section>

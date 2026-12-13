@@ -1,0 +1,7 @@
+<nav class="profile-links" aria-label="Profiles">
+  {{ range . }}
+    <a href="{{ .url }}" title="{{ .name }}" target="_blank" rel="noopener">
+      <img src="{{ .icon }}" alt="{{ .name }}" width="22" height="22">
+    </a>
+  {{ end }}
+</nav>

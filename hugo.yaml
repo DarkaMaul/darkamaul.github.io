@@ -64,11 +64,24 @@ params:
     image: /images/avatar.jpg
     cv: /uploads/challande-cv.pdf
     profiles:
-      - {name: GitHub, url: "https://github.com/DarkaMaul"}
-      - {name: LinkedIn, url: "https://www.linkedin.com/in/alexis-challande/"}
-      - {name: Google Scholar, url: "https://scholar.google.fr/citations?user=FbVm3psAAAAJ"}
-      - {name: ORCID, url: "https://orcid.org/0000-0001-9116-709X"}
-      - {name: Bluesky, url: "https://bsky.app/profile/darkamaul.bsky.social"}
+      - name: GitHub
+        url: https://github.com/DarkaMaul
+        icon: /fontawesome-6/svgs/brands/github.svg
+      - name: LinkedIn
+        url: https://www.linkedin.com/in/alexis-challande/
+        icon: /fontawesome-6/svgs/brands/linkedin.svg
+      - name: X
+        url: https://x.com/DarkaMaul
+        icon: /fontawesome-6/svgs/brands/x-twitter.svg
+      - name: Bluesky
+        url: https://bsky.app/profile/darkamaul.bsky.social
+        icon: /images/bluesky.svg
+      - name: Google Scholar
+        url: https://scholar.google.fr/citations?user=FbVm3psAAAAJ
+        icon: /fontawesome-6/svgs/solid/graduation-cap.svg
+      - name: ORCID
+        url: https://orcid.org/0000-0001-9116-709X
+        icon: /fontawesome-6/svgs/brands/orcid.svg
 
   about:
     enable: true
@@ -148,9 +161,3 @@ params:
       I’d be glad to discuss research collaborations, projects and speaking invitations.
     btnName: alexis@challande.eu
     btnLink: mailto:alexis@challande.eu
-
-  footer:
-    socialNetworks:
-      github: https://github.com/DarkaMaul
-      linkedin: https://www.linkedin.com/in/alexis-challande/
-      bluesky: https://bsky.app/profile/darkamaul.bsky.social
