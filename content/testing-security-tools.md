@@ -1,5 +1,5 @@
 ---
-title: "What 43 workflows taught me about testing security tools"
+title: "Why rare cases matter when testing security tools"
 description: "A rare feature in a test corpus can matter to some of the most widely used projects."
 date: 2026-12-13
 author: Alexis Challande

@@ -1,47 +1,17 @@
-"""Render the public CV and social card. Run from the repository root."""
+"""Render the social card. Run from the repository root."""
 from base64 import b64encode
 from html import escape
 from pathlib import Path
 from shutil import which
-from urllib.parse import urljoin
 
 import yaml
 from playwright.sync_api import sync_playwright
 
 
-def load(name):
-    return yaml.safe_load(Path(name).read_text(encoding="utf-8"))
-
-
-def link(label, url):
-    href = urljoin("https://alexis.challande.eu/", url)
-    return f'<a href="{escape(href)}">{escape(label)}</a>'
-
-
-def references(items):
-    for item in items:
-        url = item["url"] if "url" in item else item["links"][0][1]
-        yield f'<p>{link(item["title"], url)} · {escape(item["venue"])}</p>'
-
-
-def advisories(items):
-    for item in items:
-        links = [link(name, url) for name, url in item["links"] if "-" in name]
-        yield (f'<tr><td>{item["year"]}</td><td>{escape(item["project"])}</td>'
-               f'<td>{" · ".join(links)}</td></tr>')
-
-
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(executable_path=which("chromium"))
     page = browser.new_page(viewport={"width": 1200, "height": 630})
-    page.set_content(Path("docs/cv.html").read_text(encoding="utf-8"))
-    for name in ("publications", "writing", "disclosures"):
-        render = advisories if name == "disclosures" else references
-        rows = "".join(render(load(f"data/{name}.yaml")))
-        page.locator(f"#{name}").evaluate("(el, rows) => el.innerHTML = rows", rows)
-    page.pdf(path="static/uploads/challande-cv.pdf", prefer_css_page_size=True)
-
-    hero = load("hugo.yaml")["params"]["hero"]
+    hero = yaml.safe_load(Path("hugo.yaml").read_text(encoding="utf-8"))["params"]["hero"]
     portrait = "data:image/jpeg;base64," + b64encode(Path("static" + hero["image"]).read_bytes()).decode()
     page.set_content(f"""
         <style>

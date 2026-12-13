@@ -10,6 +10,6 @@ Run `hugo server` to preview or `hugo --minify --gc` to build with Hugo Extended
 
 ## Public CV and social preview
 
-Edit the first page in `docs/cv.html`. The second page uses the publication, writing and disclosure data. The social preview uses the existing portrait.
+To update the downloadable CV, replace `static/uploads/challande-cv.pdf`.
 
-To regenerate both files, install PyYAML and Playwright in a Python environment with Chromium and Open Sans available, then run `python docs/render.py` from the repository root. Check the two-page PDF and the 1200 × 630 image before committing them. Hugo serves the checked-in assets without Python.
+To regenerate the social preview from the existing portrait, install PyYAML and Playwright in a Python environment with Chromium and Open Sans available, then run `python docs/render.py` from the repository root. Hugo serves the checked-in assets without Python.
