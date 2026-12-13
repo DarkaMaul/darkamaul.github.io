@@ -12,6 +12,7 @@ with sync_playwright() as playwright:
     browser = playwright.chromium.launch(executable_path=which("chromium"))
     page = browser.new_page(viewport={"width": 1200, "height": 630})
     hero = yaml.safe_load(Path("hugo.yaml").read_text(encoding="utf-8"))["params"]["hero"]
+    role, company = hero["subtitle"].rsplit(" at ", 1)
     portrait = "data:image/jpeg;base64," + b64encode(Path("static" + hero["image"]).read_bytes()).decode()
     page.set_content(f"""
         <style>
@@ -24,10 +25,11 @@ with sync_playwright() as playwright:
           img {{ width: 330px; border-radius: 24px }}
         </style>
         <div><h1>{escape(hero['title'])}</h1>
-        <p>Security Engineer &amp; Researcher<br>Trail of Bits · Paris, France</p>
+        <p>{escape(role)}<br>{escape(company)} · {escape(hero['location'])}</p>
         <small>alexis.challande.eu</small></div>
         <img src="{portrait}" alt="">
     """)
     assert page.locator("img").evaluate("el => el.naturalWidth > 0")
+    page.evaluate("document.fonts.ready")
     page.screenshot(path="static/images/social.jpg", quality=94)
     browser.close()

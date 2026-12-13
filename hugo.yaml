@@ -1,6 +1,6 @@
 baseURL: "https://alexis.challande.eu/"
 locale: "en-us"
-title: "Alexis Challande — Security Engineer & Researcher at Trail of Bits"
+title: "Alexis Challande — Senior Security Engineer & Researcher at Trail of Bits"
 
 module:
   imports:
@@ -13,17 +13,18 @@ enableRobotsTXT: true
 
 menus:
   main:
-    - {name: About, url: "/#about", weight: 10}
-    - {name: Work, url: "/#projects", weight: 20}
-    - {name: Writing, url: "/#achievements", weight: 30}
-    - {name: Talks, url: "/#publications", weight: 40}
-    - {name: Disclosures, url: "/#disclosures", weight: 50}
-    - {name: Contact, url: "/#contact", weight: 60}
+    - {name: Work, url: "/#projects", weight: 10}
+    - {name: Writing, url: "/#achievements", weight: 20}
+    - {name: Talks, url: "/#publications", weight: 30}
+    - {name: Disclosures, url: "/#disclosures", weight: 40}
+    - {name: Experience, url: "/#experience", weight: 50}
+    - {name: Education, url: "/#education", weight: 60}
+    - {name: Contact, url: "/#contact", weight: 70}
 
 params:
   title: "Alexis Challande"
   description: >-
-    Alexis Challande is a security engineer and researcher at Trail of Bits, based in Paris.
+    Alexis Challande is a senior security engineer and researcher at Trail of Bits, based in Paris.
     His work spans Python package security, static analysis and AI-assisted vulnerability research.
   images: ["/images/social.jpg"]
   favicon: "/fav.png"
@@ -47,14 +48,13 @@ params:
       enable: true
       showOnScrollUp: true
     menus:
-      disableAbout: true
       disableExperience: true
       disableEducation: true
       disableContact: true
 
   hero:
     title: Alexis Challande
-    subtitle: Security Engineer & Researcher at Trail of Bits
+    subtitle: Senior Security Engineer & Researcher at Trail of Bits
     location: Paris, France
     content: >-
       I help secure the Python software supply chain.
@@ -83,18 +83,6 @@ params:
         url: https://orcid.org/0000-0001-9116-709X
         icon: /fontawesome-6/svgs/brands/orcid.svg
 
-  about:
-    enable: true
-    title: About
-    content: |-
-      How do you tell whether a phone includes a security fix when all you have is the compiled software?
-      That question drove my PhD at École Polytechnique and Quarkslab. I built Quokka to make binary analysis
-      easier and worked with Robin David and Guénaël Renault to link **1,359 vulnerabilities** to the commits that fixed them.
-
-      At Trail of Bits, I work on both sides of that problem. I help maintainers prove where a release came from,
-      and I look for patterns that expose the same flaw across many projects. My current research asks how
-      to measure what AI agents find, what they miss and when a static analyzer does the job better.
-
   experience:
     enable: true
     title: Experience
@@ -102,9 +90,10 @@ params:
       - company: Trail of Bits
         companyUrl: https://www.trailofbits.com/
         jobs:
-          - name: Security Engineer
+          - name: Senior Security Engineer
             date: Sep 2023 – present
             content: |-
+              I joined Trail of Bits as a Security Engineer.
               I work on Python packaging, cryptography and automated security research.
               I built infrastructure to evaluate AI agents and use CodeQL and Semgrep to investigate
               recurring security flaws. [See disclosures](#disclosures).
