@@ -1,0 +1,16 @@
+{{ with site.Params.hero }}
+<section id="hero" class="portfolio">
+  <div>
+    <div class="location">{{ .location }}</div>
+    <h1>{{ .title }}</h1>
+    <h2>{{ .subtitle }}</h2>
+    <p>{{ .content }}</p>
+    <div class="actions">
+      <a href="#projects">Selected work <span aria-hidden="true">↓</span></a>
+      <a href="{{ .cv }}" download>Download CV</a>
+    </div>
+    {{ partial "profiles.html" .profiles }}
+  </div>
+  <img src="{{ .image }}" alt="Alexis Challande" width="911" height="842">
+</section>
+{{ end }}

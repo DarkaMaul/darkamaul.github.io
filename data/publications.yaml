@@ -1,0 +1,42 @@
+- title: "Denial of Service using recursions: not even Rust is going to save you"
+  venue: SSTIC · Rennes · 2026
+  links:
+    - [Talk and slides, https://www.sstic.org/2026/presentation/dos_using_recursions_not_even_rust_is_going_to_save_you/]
+    - [Video, https://static.sstic.org/videos2026/1080p/dos_using_recursions_not_even_rust_is_going_to_save_you.mp4]
+
+- title: Low-Effort Denial of Service with Recursion
+  venue: DistrictCon · Washington, DC · 2025 · With Brad Swain
+  links:
+    - [Program, https://www.districtcon.org/year-0-archive/agenda]
+    - [Article, https://blog.trailofbits.com/2025/02/21/dont-recurse-on-untrusted-input/]
+
+- title: "Input-Driven Recursion: Ongoing Security Risks"
+  venue: Trail of Bits · 2024 · With Brad Swain
+  links:
+    - [White paper, https://resources.trailofbits.com/hubfs/Resources/trailofbits-20241218-recursion-whitepaper.pdf]
+
+- title: "Quokka: A Fast and Accurate Binary Exporter"
+  venue: GreHack · Grenoble · 2022 · With Robin David and Guénaël Renault
+  links:
+    - [Paper, https://hal.science/hal-03845728]
+    - [Program, https://grehack.fr/2022/program/]
+    - [Article, https://blog.quarkslab.com/quokka-a-fast-and-accurate-binary-exporter.html]
+
+- title: Towards 1-day Vulnerability Detection using Semantic Patch Signatures
+  venue: PhD thesis · Institut Polytechnique de Paris · 2022
+  links:
+    - [Thesis record, https://theses.fr/2022IPPAX096]
+    - [Manuscript, https://theses.hal.science/tel-03950382]
+    - [Slides, /uploads/thesis-slides.pdf]
+
+- title: Building a Commit-level Dataset of Real-world Vulnerabilities
+  venue: CODASPY · Baltimore · 2022 · With Robin David and Guénaël Renault
+  links:
+    - [Paper, https://doi.org/10.1145/3508398.3511495]
+    - [Article, https://blog.quarkslab.com/commit-level-vulnerability-dataset.html]
+
+- title: Exploitation du graphe de dépendance d’AOSP à des fins de sécurité
+  venue: SSTIC · Rennes · 2021 · With Guénaël Renault and Robin David
+  links:
+    - [Talk and slides, https://www.sstic.org/2021/presentation/bgraph/]
+    - [BGraph, https://github.com/quarkslab/bgraph]

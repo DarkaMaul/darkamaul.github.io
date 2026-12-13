@@ -1,0 +1,73 @@
+# Year of publication. A CVE number may have been reserved earlier.
+- year: 2026
+  project: orjson
+  finding: Code execution and JSON parsing flaws
+  links:
+    - [CVE-2026-120505, "https://www.cve.org/CVERecord?id=CVE-2026-120505"]
+    - [CVE-2026-120506, "https://www.cve.org/CVERecord?id=CVE-2026-120506"]
+  reference: [Timeline, "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/#appendix-disclosure-timeline"]
+- year: 2026
+  project: cbor2
+  finding: Use-after-free
+  links:
+    - [GHSA-gg4m-grc6-63f2, https://github.com/agronholm/cbor2/security/advisories/GHSA-gg4m-grc6-63f2]
+- year: 2026
+  project: Immich
+  finding: Remote code execution via SVG uploads
+  links:
+    - [CVE-2026-105764, https://github.com/immich-app/immich/security/advisories/GHSA-q89f-h332-8q2h]
+- year: 2026
+  project: libevent
+  finding: Library vulnerabilities
+  links:
+    - [GHSA-3rpf-frgx-xq34, https://github.com/libevent/libevent/security/advisories/GHSA-3rpf-frgx-xq34]
+    - [GHSA-c2pj-cg4r-88c8, https://github.com/libevent/libevent/security/advisories/GHSA-c2pj-cg4r-88c8]
+- year: 2026
+  project: SurrealDB
+  finding: Denial of service
+  links:
+    - [GHSA-q729-696q-g9pq, https://github.com/surrealdb/surrealdb/security/advisories/GHSA-q729-696q-g9pq]
+    - [GHSA-q8qp-67f9-wr3f, https://github.com/surrealdb/surrealdb/security/advisories/GHSA-q8qp-67f9-wr3f]
+- year: 2026
+  project: NVIDIA Triton Inference Server
+  finding: Denial of service
+  links:
+    - [CVE-2025-33238, "https://www.cve.org/CVERecord?id=CVE-2025-33238"]
+    - [CVE-2025-33254, "https://www.cve.org/CVERecord?id=CVE-2025-33254"]
+  reference: [Bulletin, https://nvidia.custhelp.com/app/answers/detail/a_id/5790]
+- year: 2026
+  project: Immich
+  finding: Privilege escalation
+  links:
+    - [CVE-2026-23896, https://github.com/immich-app/immich/security/advisories/GHSA-237r-x578-h5mv]
+- year: 2025
+  project: Google Protobuf
+  finding: Denial of service
+  links:
+    - [CVE-2025-4565, "https://www.cve.org/CVERecord?id=CVE-2025-4565"]
+- year: 2025
+  project: Elasticsearch
+  finding: Denial of service
+  links:
+    - [CVE-2024-52981, "https://www.cve.org/CVERecord?id=CVE-2024-52981"]
+    - [CVE-2024-52980, "https://www.cve.org/CVERecord?id=CVE-2024-52980"]
+- year: 2025
+  project: Square Wire
+  finding: Unbounded recursion
+  links:
+    - [CVE-2024-58103, "https://www.cve.org/CVERecord?id=CVE-2024-58103"]
+- year: 2024
+  project: rust-protobuf
+  finding: Denial of service
+  links:
+    - [RUSTSEC-2024-0437, https://rustsec.org/advisories/RUSTSEC-2024-0437.html]
+- year: 2024
+  project: XStream
+  finding: Denial of service
+  links:
+    - [CVE-2024-47072, "https://www.cve.org/CVERecord?id=CVE-2024-47072"]
+- year: 2024
+  project: Google Protobuf
+  finding: Denial of service
+  links:
+    - [CVE-2024-7254, "https://www.cve.org/CVERecord?id=CVE-2024-7254"]
