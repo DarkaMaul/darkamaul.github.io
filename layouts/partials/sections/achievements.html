@@ -6,7 +6,7 @@
       <p>Research note · {{ .Date.Format "2006" }}</p>
     </article>
   {{ end }}
-  {{ range site.Data.writing }}
+  {{ range hugo.Data.writing }}
     <article class="entry">
       <h3><a href="{{ .url }}">{{ .title }}</a></h3>
       <p>{{ .venue }}</p>

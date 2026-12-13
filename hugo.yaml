@@ -1,5 +1,5 @@
 baseURL: "https://alexis.challande.eu/"
-languageCode: "en-us"
+locale: "en-us"
 title: "Alexis Challande — Security Engineer & Researcher at Trail of Bits"
 
 module:

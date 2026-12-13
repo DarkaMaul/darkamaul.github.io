@@ -7,7 +7,7 @@
       <tr><th scope="col">Year</th><th scope="col">Project</th><th scope="col">Finding</th><th scope="col">Advisories</th></tr>
     </thead>
     <tbody>
-      {{ range site.Data.disclosures }}
+      {{ range hugo.Data.disclosures }}
         <tr>
           <td>{{ .year }}</td>
           <th scope="row">{{ .project }}</th>
