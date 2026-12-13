@@ -1,7 +1,7 @@
 - title: Verifying Python releases
   summary: >-
     I designed and built the RFC 3161 client that lets Sigstore verify when a signature was made.
-    I also implemented storage for PEP 740 attestations in PyPI so users can check who published a package.
+    I was also part of the team that brought PEP 740 attestations to PyPI, helping users verify who published a package.
   links:
     - [rfc3161-client, https://github.com/trailofbits/rfc3161-client]
     - [PyPI, https://github.com/pypi/warehouse/pull/16302]
