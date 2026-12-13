@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Alexis Challande | Security Engineer &amp; Researcher</title>
+<style>
+  @page { size: A4; margin: 15mm 17mm; }
+  body { margin: 0; color: #1b2c45; font: 10.25pt/1.42 "Open Sans", sans-serif; }
+  h1, h2, h3, p { margin: 0; }
+  h1 { font-size: 30pt; letter-spacing: -.8pt; }
+  h2 { font-size: 12pt; color: #0756ac; border-bottom: 1px solid #aebed4; padding-bottom: 3pt; margin: 14pt 0 6pt; }
+  h3 { margin: 8pt 0 2pt; font-size: 10.75pt; }
+  header, h3 { display: flex; justify-content: space-between; align-items: baseline; }
+  header { align-items: center; border-top: 3pt solid #0756ac; padding-top: 8pt; }
+  header p { color: #0756ac; font-size: 12pt; }
+  address { text-align: right; font: inherit; }
+  a { color: #0756ac; text-decoration: none; }
+  time { font-weight: normal; font-size: 9pt; }
+  ul { padding-left: 14pt; margin: 4pt 0; }
+  li { margin-bottom: 3pt; }
+  .summary { margin-top: 12pt; font-size: 11pt; }
+  #research { break-before: page; font-size: 9.5pt; }
+  #research header { font-size: 16pt; font-weight: bold; }
+  #research p { margin: 5pt 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+  td { border-bottom: .5pt solid #dfe6ee; padding: 3pt 3pt 3pt 0; }
+  small { display: block; margin-top: 9pt; color: #465e7e; }
+</style>
+<header>
+  <div>
+    <h1>Alexis Challande</h1>
+    <p>Security Engineer &amp; Researcher · Paris, France</p>
+  </div>
+  <address>
+    <a href="mailto:alexis@challande.eu">alexis@challande.eu</a><br>
+    <a href="https://alexis.challande.eu/">alexis.challande.eu</a><br>
+    <a href="https://github.com/DarkaMaul">GitHub</a> · <a href="https://www.linkedin.com/in/alexis-challande/">LinkedIn</a> · <a href="https://orcid.org/0000-0001-9116-709X">ORCID</a>
+  </address>
+</header>
+<p class="summary">I build security infrastructure for Python and evaluate tools for finding vulnerabilities in open-source software. My research spans binary analysis, static analysis and AI agents.</p>
+<h2>Experience</h2>
+<h3>Trail of Bits · Security Engineer <time>Sep 2023 – present</time></h3>
+<ul>
+  <li>Designed and built <a href="https://github.com/trailofbits/rfc3161-client">rfc3161-client</a> for Sigstore timestamp verification and implemented <a href="https://github.com/pypi/warehouse/pull/16302">PEP 740 attestation storage</a> in PyPI. Helped strengthen Trusted Publishing for GitHub and GitLab.</li>
+  <li>Contributed to ML-KEM and ML-DSA support in Python’s cryptography library, including AWS-LC integration and tests.</li>
+  <li>Built Azure infrastructure to evaluate AI agents on security tasks. Automated patch and variant analysis with GitHub Security Lab Taskflow.</li>
+  <li>Co-authored the orjson disclosure and helped ship meteorjson, a temporary fork for applications migrating away from the affected library.</li>
+  <li>Worked with zizmor maintainers to improve analysis of GitHub Actions workflows. Our evaluation covered 41,253 workflows from 6,612 repositories and led to 15 merged pull requests.</li>
+  <li>Investigated recursion-related denial of service with CodeQL. Presented the research at DistrictCon in 2025 and SSTIC in 2026.</li>
+  <li>Helped reduce PyPI’s test suite runtime from 163 seconds to 30 while the suite grew to more than 4,700 tests.</li>
+</ul>
+<h3>Quarkslab · Security Engineer &amp; PhD Researcher <time>Oct 2018 – Dec 2022</time></h3>
+<ul>
+  <li>Studied how to identify security patches in Android binaries without access to source code. Co-created a dataset linking 1,359 vulnerabilities to their fixing commits.</li>
+  <li>Built <a href="https://github.com/quarkslab/quokka">Quokka</a> to export IDA Pro analysis for offline use and <a href="https://github.com/quarkslab/bgraph">BGraph</a> to trace Android build dependencies. Reverse-engineered Android applications for security audits.</li>
+</ul>
+<h3>ANSSI · Research Intern <time>Mar – Aug 2018</time></h3>
+<p>Built an IDA Pro plugin that used symbolic execution to identify cryptography in binaries.</p>
+<h3>AXA CS · Cybersecurity Apprentice <time>Sep 2015 – Aug 2016</time></h3>
+<p>Helped implement ISO 27000 series information security standards.</p>
+<h2>Education</h2>
+<p><b>PhD in Computer Science</b> · Institut Polytechnique de Paris, École Polytechnique · 2022</p>
+<p><b>MSc in Computer Science, Digital Security</b> · EURECOM · 2018</p>
+<p><b>BSc in Computer Science</b> · Université Pierre et Marie Curie · 2015</p>
+<h2>Technical skills</h2>
+<p>Python, Rust, C, C++, CodeQL, Semgrep, IDA Pro, Ghidra, GitHub Actions, Docker, Azure, AWS, Terraform</p>
+<section id="research">
+  <header>Alexis Challande <p>Selected research · December 2026</p></header>
+  <h2>Talks and publications</h2>
+  <div id="publications"></div>
+  <h2>Selected writing</h2>
+  <div id="writing"></div>
+  <h2>Coordinated disclosures</h2>
+  <table id="disclosures"></table>
+  <small>Years refer to publication dates. See <a href="https://alexis.challande.eu/#disclosures">alexis.challande.eu</a> for findings and disclosure timelines.</small>
+</section>
+</html>

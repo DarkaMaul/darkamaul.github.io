@@ -138,100 +138,101 @@
   margin-bottom: 0.15rem;
 }
 
-/* Uniform link styling — match theme's animated underline pattern */
-#achievements a.card,
-#publications a.card,
-#disclosures a.card {
-  display: block;
-  text-decoration: none;
-  color: var(--text-link-color) !important;
+/* Portfolio sections share the theme's colors and typography. */
+.portfolio {
+  width: min(100% - 2.5rem, 66rem);
+  margin: 0 auto;
+  padding: clamp(2.5rem, 5vw, 4.5rem) 0;
+  scroll-margin-top: 4rem;
+  --rule: color-mix(in srgb, currentColor 18%, transparent);
+  --link: var(--text-link-color);
 }
 
-#achievements a.card .card-title,
-#publications a.card .card-title,
-#disclosures a.card .card-title {
-  display: inline-block;
-  text-decoration: none;
-  color: var(--text-link-color) !important;
+body.dark .portfolio { --link: var(--text-link-color-dark); }
+.portfolio :is(h1, h2, h3) { line-height: 1.22; text-align: left; }
+.portfolio h2 { margin: 0 0 1.6rem; font-size: clamp(1.7rem, 3vw, 2.2rem); }
+.portfolio h3 { margin: 0; font-size: 1.2rem; }
+.portfolio p { line-height: 1.7; }
+.portfolio a { color: var(--link); text-underline-offset: .22em; }
+.portfolio a:hover { text-decoration-thickness: 2px; }
+.portfolio a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.portfolio .intro { max-width: 52rem; font-size: 1.1rem; }
+.portfolio + .portfolio { border-top: 1px solid var(--rule); }
+
+main #hero {
+  min-height: auto;
+  padding: clamp(3rem, 7vw, 7rem) 0;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 6%;
+  align-items: center;
 }
 
-#achievements a.card .card-title::after,
-#publications a.card .card-title::after,
-#disclosures a.card .card-title::after {
-  content: "";
-  display: block;
-  width: 0px;
-  height: 2px;
-  bottom: 0.37em;
-  background-color: var(--primary-color);
-  transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
-  opacity: 0.5;
-}
-
-#achievements a.card:hover .card-title::after,
-#achievements a.card:focus .card-title::after,
-#publications a.card:hover .card-title::after,
-#publications a.card:focus .card-title::after,
-#disclosures a.card:hover .card-title::after,
-#disclosures a.card:focus .card-title::after {
-  width: 100%;
-}
-
-#achievements a.card .card-text,
-#publications a.card .card-text,
-#disclosures a.card .card-text {
-  color: var(--text-color) !important;
-  opacity: 0.9;
-}
-
-/* Inline links inside card text (e.g. Manuscript · Slides) */
-#achievements .card-text a,
-#publications .card-text a,
-#disclosures .card-text a {
-  display: inline-block;
-  color: var(--text-link-color) !important;
-  text-decoration: none;
+.location { color: var(--link); font-size: .95rem; }
+main #hero h1 { font-size: clamp(2.4rem, 5.5vw, 4.4rem); margin: .25rem 0 .7rem; }
+main #hero h2 { font-size: clamp(1.15rem, 2vw, 1.55rem); opacity: 1; margin: 0; }
+main #hero p { opacity: 1; font-size: 1.1rem; line-height: 1.65; }
+main #hero img { width: 100%; height: auto; border-radius: 1.25rem; }
+.actions, .resource-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; }
+.actions { margin: 1.6rem 0 1rem; gap: .65rem; }
+.actions a {
+  border-radius: .55rem;
+  border: 1px solid var(--link);
+  padding: .5rem 1rem;
   font-weight: 500;
+  text-decoration: none;
 }
+#hero .actions a:first-child { color: var(--background-color); background: var(--link); }
+body.dark #hero .actions a:first-child { color: var(--background-color-dark); }
+.actions a:hover { box-shadow: 0 0 0 1px var(--link); }
+.resource-links { font-size: .95rem; line-height: 1.6; }
 
-#achievements .card-text a::after,
-#publications .card-text a::after,
-#disclosures .card-text a::after {
-  content: "";
-  display: block;
-  width: 0px;
-  height: 2px;
-  bottom: 0.37em;
-  background-color: var(--primary-color);
-  transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
-  opacity: 0.5;
-}
-
-#achievements .card-text a:hover::after,
-#achievements .card-text a:focus::after,
-#publications .card-text a:hover::after,
-#publications .card-text a:focus::after,
-#disclosures .card-text a:hover::after,
-#disclosures .card-text a:focus::after {
-  width: 100%;
-}
-
-/* Match card border-radius across all sections */
-#publications .card,
-#disclosures .card {
+.work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.work-grid article {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: 1px solid var(--rule);
   border-radius: 1rem;
 }
+.work-grid article:first-child { grid-column: 1 / -1; background: color-mix(in srgb, var(--link) 6%, transparent); }
+.work-grid article:first-child p { max-width: 48rem; }
+.work-grid p { margin: .75rem 0 1rem; }
+.work-grid .resource-links { margin-top: auto; }
 
-/* Project card images */
-.card-img-top {
-  object-fit: contain;
-  max-height: 80px;
-  padding: 0.5rem 0.5rem 0;
+.entry { padding: 1.1rem 0; }
+.entry + .entry, .portfolio tr { border-top: 1px solid var(--rule); }
+.entry p { margin: .25rem 0 0; font-size: .95rem; }
+#publications .entry { display: flex; justify-content: space-between; gap: 1rem; }
+#publications .resource-links { flex-shrink: 0; }
+.portfolio table { width: 100%; font-size: .95rem; }
+.portfolio :is(th, td) { padding: .8rem .75rem .8rem 0; vertical-align: top; }
+.portfolio td:last-child { width: 35%; }
+.portfolio td .resource-links { font-size: .88rem; gap: .2rem .8rem; }
+.note { max-width: 44rem; font-size: 1.1rem; }
+.note h1, .note h2 { margin: 2rem 0 1rem; }
+.note h2 { font-size: 1.6rem; }
+
+@media (max-width: 800px) {
+  main #hero { display: flex; flex-direction: column-reverse; gap: 1rem; align-items: start; padding-top: 1.5rem; }
+  main #hero img { max-width: 8rem; }
+  .work-grid { grid-template-columns: 1fr; }
+  #publications .entry { flex-direction: column; gap: .5rem; }
+  .portfolio thead { position: absolute; clip-path: inset(50%); }
+  .portfolio tbody { display: block; }
+  .portfolio tr { display: grid; grid-template-columns: auto 1fr; gap: .25rem 1rem; padding: 1rem 0; }
+  .portfolio :is(th, td) { padding: 0; }
+  .portfolio td:nth-child(n+3) { grid-column: 2; width: auto; }
+}
+@media (max-width: 420px) {
+  .actions a { font-size: .9rem; padding: .45rem .7rem; }
+  .portfolio td:nth-child(n+3) { grid-column: 1 / -1; }
 }
 
-.card-img-top[src=""] {
-  display: none;
-}
+.portfolio :is(h1, h2, h3), .actions { font-family: Alata, "Open Sans", sans-serif; }
+.portfolio :is(.resource-links, .location, table, .entry p) { font-family: Roboto, "Open Sans", sans-serif; }
+#achievements .entry a:hover { text-decoration: underline; }
+#hero .actions a:focus-visible { outline-color: var(--link); }
 
 /* Plain timeline content (transparent background, keep border) */
 .timeline-content-plain {
@@ -263,35 +264,6 @@ body.dark .navbar {
 body.dark .navbar .nav-link,
 body.dark .navbar .navbar-brand {
   color: var(--text-color-dark, #e4e6eb) !important;
-}
-
-/* Hero section */
-body.dark #hero h1 {
-  color: var(--primary-color-dark, #ffffff) !important;
-}
-
-body.dark #hero h2,
-body.dark #hero .subtitle {
-  color: var(--text-secondary-color-dark, #b0b3b8) !important;
-}
-
-body.dark .social-icon {
-  color: var(--text-color-dark, #e4e6eb) !important;
-  border-color: var(--text-secondary-color-dark, #b0b3b8) !important;
-}
-
-body.dark .social-icon:hover {
-  background-color: var(--secondary-color-dark, #212529) !important;
-}
-
-body.dark .social-icon img {
-  filter: brightness(0) invert(1);
-}
-
-/* Hero resume button */
-body.dark #hero .btn {
-  color: var(--text-color-dark, #e4e6eb) !important;
-  border-color: var(--text-secondary-color-dark, #b0b3b8) !important;
 }
 
 /* Section headings */
@@ -339,24 +311,6 @@ body.dark .timeline-date {
 
 body.dark .timeline-dot {
   background: var(--background-color-dark, #18191a);
-}
-
-/* Bootstrap cards (education, projects) */
-body.dark .card {
-  background: var(--secondary-background-color-dark, #212529) !important;
-  border-color: #495057;
-  color: var(--text-color-dark, #e4e6eb) !important;
-}
-
-body.dark .card .card-body,
-body.dark .card .card-title,
-body.dark .card .card-text,
-body.dark .card small {
-  color: var(--text-color-dark, #e4e6eb) !important;
-}
-
-body.dark .card a h6 {
-  color: var(--text-link-color-dark, #ffffff) !important;
 }
 
 /* Contact section */

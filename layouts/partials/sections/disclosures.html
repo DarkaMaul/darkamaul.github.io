@@ -1,37 +1,20 @@
-{{ if .Site.Params.disclosures.enable | default false }}
-{{- $disclosures := .Site.Params.disclosures -}}
-<section id="disclosures" class="py-5">
-    <div class="container">
-        <h3 class="text-center">{{ $disclosures.title | default "Disclosures" }}</h3>
-        <div class="px-0 px-md-5 px-lg-5">
-            <div class="row justify-content-center px-3 px-md-5 px-lg-5">
-                {{ range $disclosures.items }}
-                {{ if .url }}
-                <div class="col-lg-4 col-md-6 my-3">
-                    <a class="card my-3 h-100 p-3" href="{{ .url }}" title="{{ .title }}" target="_blank">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">{{ .title }}</h5>
-                            <div class="card-text secondary-font">
-                                {{ .content | safeHTML }}
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                {{ else }}
-                <div class="col-lg-4 col-md-6 my-3">
-                    <div class="card my-3 h-100 p-3" title="{{ .title }}">
-                        <div class="card-body bg-transparent">
-                            <h5 class="card-title bg-transparent">{{ .title }}</h5>
-                            <div class="card-text secondary-font">
-                                {{ .content | safeHTML }}
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                {{ end }}
-                {{ end }}
-            </div>
-        </div>
-    </div>
+<section id="disclosures" class="portfolio">
+  <h2>Security disclosures</h2>
+  <p class="intro">I report findings to maintainers and work with them on coordinated disclosure.
+    These public records include individual and collaborative research, grouped by publication year.</p>
+  <table aria-label="Published security advisories">
+    <thead>
+      <tr><th scope="col">Year</th><th scope="col">Project</th><th scope="col">Finding</th><th scope="col">Advisories</th></tr>
+    </thead>
+    <tbody>
+      {{ range site.Data.disclosures }}
+        <tr>
+          <td>{{ .year }}</td>
+          <th scope="row">{{ .project }}</th>
+          <td>{{ .finding }}</td>
+          <td>{{ partial "resource-links.html" .links }}</td>
+        </tr>
+      {{ end }}
+    </tbody>
+  </table>
 </section>
-{{ end }}

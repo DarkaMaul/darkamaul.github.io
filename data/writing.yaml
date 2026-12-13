@@ -1,0 +1,18 @@
+- title: Unpatched critical vulnerabilities in orjson
+  venue: Trail of Bits · 2026 · With William Tan and Predrag Gruevski
+  url: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+- title: Shipping post-quantum cryptography to Python
+  venue: Trail of Bits · 2026
+  url: https://blog.trailofbits.com/2026/06/30/shipping-post-quantum-cryptography-to-python/
+- title: Bringing full YAML anchor support to zizmor
+  venue: Trail of Bits · 2026
+  url: https://blog.trailofbits.com/2026/05/22/we-hardened-zizmors-github-actions-static-analyzer/
+- title: Making PyPI’s test suite 81% faster
+  venue: Trail of Bits · 2025
+  url: https://blog.trailofbits.com/2025/05/01/making-pypis-test-suite-81-faster/
+- title: Don’t recurse on untrusted input
+  venue: Trail of Bits · 2025 · With Brad Swain
+  url: https://blog.trailofbits.com/2025/02/21/dont-recurse-on-untrusted-input/
+- title: An Experimental Study of Different Binary Exporters
+  venue: Quarkslab · 2019
+  url: https://blog.quarkslab.com/an-experimental-study-of-different-binary-exporters.html

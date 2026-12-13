@@ -1,0 +1,59 @@
+- title: Verifying Python releases
+  summary: >-
+    I designed and built the RFC 3161 client that lets Sigstore verify when a signature was made.
+    I also implemented storage for PEP 740 attestations in PyPI so users can check who published a package.
+  links:
+    - [rfc3161-client, https://github.com/trailofbits/rfc3161-client]
+    - [PyPI, https://github.com/pypi/warehouse/pull/16302]
+    - [Sigstore, https://github.com/sigstore/sigstore-python/pull/1206]
+
+- title: From orjson to meteorjson
+  summary: >-
+    I co-authored the disclosure of critical flaws in orjson, a Python library with about eight million daily
+    downloads at the time. I helped ship meteorjson, a temporary fork that gave users time to migrate.
+  links:
+    - [Research, https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/]
+    - [Release, https://pypi.org/project/meteorjson/]
+    - [Migration tool, https://github.com/trailofbits/skills/pull/552]
+
+- title: Testing zizmor on 41,253 workflows
+  summary: >-
+    Only 43 workflows in our sample used YAML anchors. They included Bitcoin Core, PHP and OpenSSL.
+    Our work with zizmor’s maintainers to improve GitHub Actions analysis led to 20 issues and 15 merged pull requests.
+  links:
+    - [Field study, https://blog.trailofbits.com/2026/05/22/we-hardened-zizmors-github-actions-static-analyzer/]
+    - [Contributions, "https://github.com/zizmorcore/zizmor/pulls?q=is%3Apr+author%3ADarkaMaul"]
+
+- title: Post-quantum cryptography for Python
+  summary: >-
+    I contributed code and tests for ML-KEM key encapsulation and ML-DSA signatures in Python’s cryptography library.
+    Developers can now use these NIST standards through familiar Python APIs.
+  links:
+    - [Article, https://blog.trailofbits.com/2026/06/30/shipping-post-quantum-cryptography-to-python/]
+    - [ML-KEM, https://github.com/pyca/cryptography/pull/14598]
+    - [ML-DSA, https://github.com/pyca/cryptography/pull/14404]
+
+- title: Tracking a recurring flaw across projects
+  summary: >-
+    Brad Swain and I used CodeQL to study how recursive processing of untrusted data can take services offline.
+    We found problems in projects including Elasticsearch, Protocol Buffers and XStream.
+  links:
+    - [White paper, https://resources.trailofbits.com/hubfs/Resources/trailofbits-20241218-recursion-whitepaper.pdf]
+    - [SSTIC talk, https://www.sstic.org/2026/presentation/dos_using_recursions_not_even_rust_is_going_to_save_you/]
+
+- title: Making PyPI’s test suite 81% faster
+  summary: >-
+    I helped cut the time to run Warehouse’s tests from 163 seconds to 30 while the suite grew
+    from 3,900 to over 4,700 tests. Faster feedback makes it easier for maintainers to check every change.
+  links:
+    - [Benchmarks, https://blog.trailofbits.com/2025/05/01/making-pypis-test-suite-81-faster/]
+    - [Warehouse, https://github.com/pypi/warehouse/pull/16523]
+
+- title: Quokka and Android patch detection
+  summary: >-
+    I built Quokka to export IDA Pro’s analysis so researchers can compare compiled programs offline.
+    Our Android dataset pairs vulnerable and fixed code to help evaluate patch detection tools.
+  links:
+    - [Quokka, https://github.com/quarkslab/quokka]
+    - [Documentation, https://quarkslab.github.io/quokka/]
+    - [Dataset, https://blog.quarkslab.com/commit-level-vulnerability-dataset.html]

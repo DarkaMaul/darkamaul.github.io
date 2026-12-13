@@ -1,0 +1,12 @@
+<section id="projects" class="portfolio">
+  <h2>Selected work</h2>
+  <div class="work-grid">
+    {{ range site.Data.work }}
+      <article>
+        <h3>{{ .title }}</h3>
+        <p>{{ .summary }}</p>
+        {{ partial "resource-links.html" .links }}
+      </article>
+    {{ end }}
+  </div>
+</section>

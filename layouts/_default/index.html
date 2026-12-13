@@ -1,24 +1,20 @@
 {{ define "head" }}
-<meta name="description" content={{ .Site.Params.description }}>
-<link rel="stylesheet" href="{{ (printf "%scss/index.css" (.Site.Params.staticPath | default "")) | relURL }}" media="all">
-<link rel="stylesheet" href="{{ (printf "%scss/projects.css" (.Site.Params.staticPath | default "")) | relURL }}" media="all">
-
-<!-- fontawesome -->
-<script defer src="{{ (printf "%sfontawesome-6/all-6.4.2.js" (.Site.Params.staticPath | default "")) | relURL }}"></script>
+<meta name="description" content="{{ .Site.Params.description }}">
+<link rel="stylesheet" href="/css/index.css">
 {{ end }}
 
-{{ define "title" }}
-{{ .Site.Title }}
-{{ end }}
+{{ define "title" }}{{ .Site.Title }}{{ end }}
 
 {{ define "main" }}
-{{- partial "sections/hero/index.html" . -}}
-{{- partial "sections/about.html" . -}}
-{{- partial "sections/experience.html" . -}}
-{{- partial "sections/education.html" . -}}
-{{- partial "sections/projects.html" . -}}
-{{- partial "sections/achievements.html" . -}}
-{{- partial "sections/publications.html" . -}}
-{{- partial "sections/disclosures.html" . -}}
-{{- partial "sections/contact.html" . -}}
+<main>
+  {{ partial "sections/hero.html" . }}
+  {{ partial "sections/about.html" . }}
+  {{ partial "sections/work.html" . }}
+  {{ partial "sections/achievements.html" . }}
+  {{ partial "sections/publications.html" . }}
+  {{ partial "sections/disclosures.html" . }}
+  {{ partial "sections/experience.html" . }}
+  {{ partial "sections/education.html" . }}
+  {{ partial "sections/contact.html" . }}
+</main>
 {{ end }}

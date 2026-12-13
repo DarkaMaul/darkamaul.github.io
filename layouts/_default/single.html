@@ -1,0 +1,12 @@
+{{ define "head" }}<meta name="description" content="{{ .Description }}">{{ end }}
+{{ define "title" }}{{ .Title }} | {{ site.Params.title }}{{ end }}
+{{ define "main" }}
+<main class="portfolio note">
+  <article>
+    <a href="/#achievements">← Research &amp; writing</a>
+    <h1>{{ .Title }}</h1>
+    <p>{{ .Params.author }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+    {{ .Content }}
+  </article>
+</main>
+{{ end }}
